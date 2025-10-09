@@ -5,6 +5,8 @@
 struct Node {
     int key;
     std::unique_ptr<Node> l, r;
+    std::unique_ptr<Node> left;
+    std::unique_ptr<Node> right;
     explicit Node(int k) : key(k) {}
 };
 

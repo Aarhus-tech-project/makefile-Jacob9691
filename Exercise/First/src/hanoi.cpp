@@ -2,7 +2,6 @@
 
 // TODO: implement recursively, no loops needed.
 std::uint64_t hanoi_moves(int n) {
-    (void)n; // remove after implementing
-    // return 0 for now so it compiles; tests will fail until you implement the solution.
-    return 0;
+    if (n <= 0) return 0;
+    return 2 * hanoi_moves(n - 1) + 1;
 }
